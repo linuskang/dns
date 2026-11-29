@@ -90,6 +90,13 @@ music2piano:
   ttl: 300
   type: CNAME
   value: linuskang.github.io.
+orca:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+  ttl: 300
+  type: CNAME
+  value: c005e94b420d1adc.vercel-dns-017.com.
 oscdr:
   octodns:
     cloudflare:
