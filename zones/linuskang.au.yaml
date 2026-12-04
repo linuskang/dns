@@ -110,9 +110,7 @@ play:
       auto-ttl: true
   ttl: 300
   type: NS
-  value:
-    - galileo.aternos.org.
-    - columbus.aternos.org.
+  value: columbus.aternos.org.
 resend._domainkey:
   octodns:
     cloudflare:
