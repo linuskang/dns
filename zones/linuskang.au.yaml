@@ -104,6 +104,13 @@ oscdr:
   ttl: 300
   type: CNAME
   value: d438d8c9327fecca.vercel-dns-017.com.
+play:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+  ttl: 300
+  type: CNAME
+  value: fond-bliss.play.minecube.net.
 resend._domainkey:
   octodns:
     cloudflare:
