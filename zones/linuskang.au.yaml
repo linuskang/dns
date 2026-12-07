@@ -110,7 +110,7 @@ play:
       auto-ttl: true
   ttl: 300
   type: CNAME
-  value: fond-bliss.play.minecube.net.
+  value: fond-bliss.play.minekube.net.
 resend._domainkey:
   octodns:
     cloudflare:
