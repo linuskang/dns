@@ -41,6 +41,13 @@ blog:
   ttl: 300
   type: CNAME
   value: 72212735ffb037cb.vercel-dns-017.com.
+c:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+  ttl: 300
+  type: CNAME
+  value: linuskang.github.io.
 demo:
   octodns:
     cloudflare:
