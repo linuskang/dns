@@ -2,7 +2,6 @@
 
 This repository currently manages DNS for these domains:
 
-- ``linuskang.au``
 - ``lkang.au``
 - ``linus.id``
 

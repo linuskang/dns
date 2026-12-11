@@ -15,11 +15,6 @@ zones:
       - config
     targets:
       - cloudflare
-  linuskang.au.:
-    sources:
-      - config
-    targets:
-      - cloudflare
   lkang.au.:
     sources:
       - config
